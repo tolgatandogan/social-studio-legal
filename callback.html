@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Social Studio - OAuth Callback</title>
+</head>
+<body>
+<h1>Authorization complete</h1>
+<p>Copy the full URL from your browser's address bar (it contains the <code>code</code> parameter) and paste it back to Social Studio.</p>
+<pre id="params"></pre>
+<script>
+document.getElementById('params').textContent = window.location.search;
+</script>
+</body>
+</html>
